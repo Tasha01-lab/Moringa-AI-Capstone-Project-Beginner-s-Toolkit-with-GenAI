@@ -1,0 +1,19 @@
+﻿Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 2012
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MyFirstGame", "MyFirstGame.csproj", "{97714CAF-18AF-43E4-A5D3-68F3A1027AEB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+	Debug|Any CPU = Debug|Any CPU
+	ExportDebug|Any CPU = ExportDebug|Any CPU
+	ExportRelease|Any CPU = ExportRelease|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{97714CAF-18AF-43E4-A5D3-68F3A1027AEB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{97714CAF-18AF-43E4-A5D3-68F3A1027AEB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{97714CAF-18AF-43E4-A5D3-68F3A1027AEB}.ExportDebug|Any CPU.ActiveCfg = ExportDebug|Any CPU
+		{97714CAF-18AF-43E4-A5D3-68F3A1027AEB}.ExportDebug|Any CPU.Build.0 = ExportDebug|Any CPU
+		{97714CAF-18AF-43E4-A5D3-68F3A1027AEB}.ExportRelease|Any CPU.ActiveCfg = ExportRelease|Any CPU
+		{97714CAF-18AF-43E4-A5D3-68F3A1027AEB}.ExportRelease|Any CPU.Build.0 = ExportRelease|Any CPU
+	EndGlobalSection
+EndGlobal
